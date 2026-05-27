@@ -1,0 +1,4 @@
+django>=5.0,<6.1
+djangorestframework>=3.14,<3.18
+django-cors-headers>=4.3,<4.10
+gunicorn>=21.0,<24.0
